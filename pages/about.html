@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME ARCHIVE // About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/data.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/sounds.js" defer></script>
+  <script src="../js/router.js" defer></script>
+</head>
+<body data-base="..">
+  <div class="scan-sweep"></div>
+
+  <header class="hud">
+    <a class="hud-logo" href="index.html"><span class="dot"></span> PRIME&nbsp;ARCHIVE</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="stats.html">Stats</a>
+      <a class="active" href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="editor.html">Editor</a>
+    </nav>
+    <div class="hud-stats">
+      <span>PLAYED <b id="hud-total">0</b></span>
+      <span>COVERS <b id="hud-covers">0</b></span>
+      <span>SYSTEMS <b id="hud-platforms">0</b></span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="blip">*</span> archive note</div>
+          <h1>About The Shelf</h1>
+          <p class="hero-sub">Prime Archive is a personal front end project for finished games. It separates the site into clean pages, reusable CSS, shared JavaScript, and a single data file that powers the whole archive.</p>
+          <div class="actions">
+            <a class="button primary" href="collection.html">Browse Collection</a>
+            <a class="button" href="stats.html">Read Stats</a>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="info-card"><b>The Idea</b><span>A portfolio website for games played across the years, including finished, partial, and midway-left games.</span></div>
+          <div class="info-card"><b>The Collection</b><span>Cover pages arranged like a shelf of game CDs collected across the years.</span></div>
+          <div class="info-card"><b>The Rule</b><span>Games are grouped as Windows, Android, Emulator, or Console.</span></div>
+          <div class="info-card"><b>How To Edit</b><span>Add game entries in `js/data.js` and place cover images inside a `covers` folder.</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>played since childhood - Windows, Android, Emulator, and Console</span>
+    <span id="foot-count">0 games played</span>
+  </footer>
+</body>
+</html>

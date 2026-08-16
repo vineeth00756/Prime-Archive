@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME ARCHIVE // Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/data.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/sounds.js" defer></script>
+  <script src="../js/router.js" defer></script>
+</head>
+<body data-base="..">
+  <div class="scan-sweep"></div>
+
+  <header class="hud">
+    <a class="hud-logo" href="index.html"><span class="dot"></span> PRIME&nbsp;ARCHIVE</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="stats.html">Stats</a>
+      <a href="about.html">About</a>
+      <a class="active" href="contact.html">Contact</a>
+      <a href="editor.html">Editor</a>
+    </nav>
+    <div class="hud-stats">
+      <span>PLAYED <b id="hud-total">0</b></span>
+      <span>COVERS <b id="hud-covers">0</b></span>
+      <span>SYSTEMS <b id="hud-platforms">0</b></span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="blip">*</span> open channel</div>
+          <h2>Contact</h2>
+          <p class="lead">For game suggestions, archive corrections, or project questions, send a message directly from here.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <form class="info-card contact-form" action="mailto:vineethyakkati00756@gmail.com" method="post" enctype="text/plain">
+          <b>Send Message</b>
+          <div class="field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" autocomplete="off" value="Prime Archive contact">
+          </div>
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="7" required></textarea>
+          </div>
+          <div class="editor-tools">
+            <button class="button primary" type="submit">Open Email</button>
+            <button class="button" type="reset">Clear</button>
+          </div>
+          <div class="message" data-contact-message></div>
+        </form>
+
+        <aside class="contact-panel">
+          <aside class="counter-panel profile-image" aria-label="Profile picture">
+            <img src="../covers/profile.png" alt="Profile picture" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+          </aside>
+          <div class="info-card contact-card">
+            <b>Email</b>
+            <a href="mailto:vineethyakkati00756@gmail.com">vineethyakkati00756@gmail.com</a>
+          </div>
+          <div class="info-card contact-card">
+            <b>Instagram</b>
+            <a href="https://instagram.com/yourusername" target="_blank" rel="noreferrer">@yourusername</a>
+          </div>
+          <div class="info-card contact-card">
+            <b>Archive Channel</b>
+            <span>Use the form to prepare a message in your default email app. Your message stays on your device until you send it.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>played since childhood - Windows, Android, Emulator, and Console</span>
+    <span id="foot-count">0 games played</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,646 @@
+[
+  {
+    "title": "Among Us",
+    "platform": "Android",
+    "year": 2018,
+    "colors": ["#FF5733", "#1E3A8A"],
+    "cover": "covers/Android/Among Us.jpg"
+  },
+  {
+    "title": "Angry Birds 2",
+    "platform": "Android",
+    "year": 2015,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds 2.jpg"
+  },
+  {
+    "title": "Angry Birds Friends",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Friends.jpg"
+  },
+  {
+    "title": "Angry Birds Rio",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Rio.jpg"
+  },
+  {
+    "title": "Angry Birds Seasons",
+    "platform": "Android",
+    "year": 2010,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Seasons.jpg"
+  },
+  {
+    "title": "Angry Birds Space",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Space.jpg"
+  },
+  {
+    "title": "Angry Birds Star Wars II",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Star Wars II.jpg"
+  },
+  {
+    "title": "Angry Birds Star Wars",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Star Wars.jpg"
+  },
+  {
+    "title": "Angry Birds Transformers",
+    "platform": "Android",
+    "year": 2014,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds Transformers.jpg"
+  },
+  {
+    "title": "Angry Birds",
+    "platform": "Android",
+    "year": 2009,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Android/Angry Birds.jpg"
+  },
+  {
+    "title": "Asphalt 7",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Android/Asphalt 7.jpg"
+  },
+  {
+    "title": "Asphalt 9 Legends",
+    "platform": "Android",
+    "year": 2018,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Android/Asphalt 9 Legends.png"
+  },
+  {
+    "title": "Asphalt Nitro",
+    "platform": "Android",
+    "year": 2016,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Android/Asphalt Nitro.jpg"
+  },
+  {
+    "title": "Asphalt 8 Airborne",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Android/Asphalt_8_Airborne.jpg"
+  },
+  {
+    "title": "Bad Piggies",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#10B981", "#7C3AED"],
+    "cover": "covers/Android/Bad Piggies.jpg"
+  },
+  {
+    "title": "BGMI",
+    "platform": "Android",
+    "year": 2021,
+    "colors": ["#1E3A8A", "#FBBF24"],
+    "cover": "covers/Android/BGMI.jpg"
+  },
+  {
+    "title": "Call of Duty Mobile",
+    "platform": "Android",
+    "year": 2019,
+    "colors": ["#1F2937", "#EF4444"],
+    "cover": "covers/Android/Call of Duty Mobile.jpg"
+  },
+  {
+    "title": "Candy Crush Jelly Saga",
+    "platform": "Android",
+    "year": 2014,
+    "colors": ["#EC4899", "#06B6D4"],
+    "cover": "covers/Android/Candy Crush Jelly Saga.jpg"
+  },
+  {
+    "title": "Candy Crush Saga",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#EC4899", "#06B6D4"],
+    "cover": "covers/Android/Candy Crush Saga.jpg"
+  },
+  {
+    "title": "Candy Crush Soda Saga",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#EC4899", "#06B6D4"],
+    "cover": "covers/Android/Candy Crush Soda Saga.jpg"
+  },
+  {
+    "title": "Car X Street",
+    "platform": "Android",
+    "year": 2021,
+    "colors": ["#DC2626", "#1F2937"],
+    "cover": "covers/Android/Car X Street.jpg"
+  },
+  {
+    "title": "Clash of Clans",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Android/Clash of Clans.jpg"
+  },
+  {
+    "title": "Clash Royale",
+    "platform": "Android",
+    "year": 2016,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Android/Clash Royale.jpg"
+  },
+  {
+    "title": "Dead Target",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#7F1D1D", "#1F2937"],
+    "cover": "covers/Android/Dead Target.jpg"
+  },
+  {
+    "title": "Dead Trigger 2",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#7F1D1D", "#1F2937"],
+    "cover": "covers/Android/Dead Trigger 2.jpg"
+  },
+  {
+    "title": "Dead Trigger",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#7F1D1D", "#1F2937"],
+    "cover": "covers/Android/Dead Trigger.jpg"
+  },
+  {
+    "title": "Doodle Army Mini Militia",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#FBBF24", "#1E3A8A"],
+    "cover": "covers/Android/Doodle Army Mini Militia.jpg"
+  },
+  {
+    "title": "Doodle Army",
+    "platform": "Android",
+    "year": 2010,
+    "colors": ["#FBBF24", "#1E3A8A"],
+    "cover": "covers/Android/Doodle Army.jpg"
+  },
+  {
+    "title": "Free Fire",
+    "platform": "Android",
+    "year": 2017,
+    "colors": ["#DC2626", "#1F2937"],
+    "cover": "covers/Android/Free Fire.jpg"
+  },
+  {
+    "title": "Fruit Ninja",
+    "platform": "Android",
+    "year": 2010,
+    "colors": ["#EF4444", "#10B981"],
+    "cover": "covers/Android/Fruit Ninja.jpg"
+  },
+  {
+    "title": "Gangster Vegas",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#1F2937", "#FBBF24"],
+    "cover": "covers/Android/Gangster Vegas.jpg"
+  },
+  {
+    "title": "Hill Climb Racing",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#DC2626", "#1E3A8A"],
+    "cover": "covers/Android/Hill Climb Racing.jpg"
+  },
+  {
+    "title": "Jet Pack Joy Ride",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#8B5CF6", "#FCD34D"],
+    "cover": "covers/Android/Jet Pack Joy Ride.jpg"
+  },
+  {
+    "title": "Little Big City",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#10B981", "#EC4899"],
+    "cover": "covers/Android/Little Big City.jpg"
+  },
+  {
+    "title": "Plants vs Zombies",
+    "platform": "Android",
+    "year": 2009,
+    "colors": ["#10B981", "#7F1D1D"],
+    "cover": "covers/Android/Plants vs Zombies.jpg"
+  },
+  {
+    "title": "Real Racing 3",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#DC2626", "#1F2937"],
+    "cover": "covers/Android/Real Racing 3.jpg"
+  },
+  {
+    "title": "Shadow Fight 2",
+    "platform": "Android",
+    "year": 2014,
+    "colors": ["#1F2937", "#FBBF24"],
+    "cover": "covers/Android/Shadow Fight 2.jpg"
+  },
+  {
+    "title": "Subway Surfers",
+    "platform": "Android",
+    "year": 2012,
+    "colors": ["#8B5CF6", "#FCD34D"],
+    "cover": "covers/Android/Subway Surfers.jpg"
+  },
+  {
+    "title": "Talking Ben",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#8B6F47", "#D4A574"],
+    "cover": "covers/Android/Talking Ben.jpg"
+  },
+  {
+    "title": "Talking Ginger",
+    "platform": "Android",
+    "year": 2010,
+    "colors": ["#F97316", "#1E3A8A"],
+    "cover": "covers/Android/Talking Ginger.jpg"
+  },
+  {
+    "title": "Talking Tom 2",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#F97316", "#1E3A8A"],
+    "cover": "covers/Android/Talking Tom 2.jpg"
+  },
+  {
+    "title": "Talking Tom",
+    "platform": "Android",
+    "year": 2010,
+    "colors": ["#F97316", "#1E3A8A"],
+    "cover": "covers/Android/Talking Tom.jpg"
+  },
+  {
+    "title": "Temple Run 2",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Android/Temple Run 2.jpg"
+  },
+  {
+    "title": "Temple Run",
+    "platform": "Android",
+    "year": 2011,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Android/Temple Run.jpg"
+  },
+  {
+    "title": "Traffic Rider",
+    "platform": "Android",
+    "year": 2016,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Android/Traffic Rider.jpg"
+  },
+  {
+    "title": "Zombie Catchers",
+    "platform": "Android",
+    "year": 2015,
+    "colors": ["#7F1D1D", "#1E3A8A"],
+    "cover": "covers/Android/Zombie Catchers.jpg"
+  },
+  {
+    "title": "Zombie Highway",
+    "platform": "Android",
+    "year": 2013,
+    "colors": ["#7F1D1D", "#1F2937"],
+    "cover": "covers/Android/Zombie Highway.jpg"
+  },
+  {
+    "title": "1942",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#DC2626", "#1F2937"],
+    "cover": "covers/Console/1942NES.jpg"
+  },
+  {
+    "title": "Adventure Island 4",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/Adventureisland4NES.jpg"
+  },
+  {
+    "title": "Adventure Island 2",
+    "platform": "Console",
+    "year": 1991,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/Adventure_Island_2 NES.jpg"
+  },
+  {
+    "title": "Adventure Island 3",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/Adventure_Island_3 NES.jpg"
+  },
+  {
+    "title": "Adventure Island",
+    "platform": "Console",
+    "year": 1986,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/Adventure_Island_NES.jpg"
+  },
+  {
+    "title": "Baseball",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#EF4444", "#FFFFFF"],
+    "cover": "covers/Console/BaseballNES.jpg"
+  },
+  {
+    "title": "Batman",
+    "platform": "Console",
+    "year": 1990,
+    "colors": ["#000000", "#FCD34D"],
+    "cover": "covers/Console/Batman_NES.jpg"
+  },
+  {
+    "title": "Bomberman",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Console/BombermanNES.jpg"
+  },
+  {
+    "title": "Bubble Bobble",
+    "platform": "Console",
+    "year": 1987,
+    "colors": ["#06B6D4", "#EC4899"],
+    "cover": "covers/Console/Bubble_bobbleNES.jpg"
+  },
+  {
+    "title": "Circus Charlie",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#EC4899", "#FBBF24"],
+    "cover": "covers/Console/CircusCharlieNES.jpg"
+  },
+  {
+    "title": "Contra",
+    "platform": "Console",
+    "year": 1988,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Console/Contra NES.jpg"
+  },
+  {
+    "title": "Donkey Kong 3",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#8B6F47", "#FBBF24"],
+    "cover": "covers/Console/DonkeyKong 3 NES.jpg"
+  },
+  {
+    "title": "Double Dragon",
+    "platform": "Console",
+    "year": 1988,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Console/DoubleDragonNES.jpg"
+  },
+  {
+    "title": "Dr. Mario",
+    "platform": "Console",
+    "year": 1990,
+    "colors": ["#EF4444", "#06B6D4"],
+    "cover": "covers/Console/Dr._Mario_box_NES.jpg"
+  },
+  {
+    "title": "Duck Hunt",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/DuckHuntNES.jpg"
+  },
+  {
+    "title": "Excitebike",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#DC2626", "#FBBF24"],
+    "cover": "covers/Console/ExcitebikeNES.jpg"
+  },
+  {
+    "title": "G.I. Joe",
+    "platform": "Console",
+    "year": 1991,
+    "colors": ["#1E3A8A", "#FCD34D"],
+    "cover": "covers/Console/G.I._Joe_NES.jpg"
+  },
+  {
+    "title": "International Cricket",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#10B981", "#1E3A8A"],
+    "cover": "covers/Console/InternationalCricketNES.jpg"
+  },
+  {
+    "title": "Jungle Book",
+    "platform": "Console",
+    "year": 1994,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Console/JungleBookNES.jpg"
+  },
+  {
+    "title": "Kung Fu Master",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Console/KungFuMasterNES.png"
+  },
+  {
+    "title": "Lode Runner",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#8B6F47", "#FCD34D"],
+    "cover": "covers/Console/Lode_Runner_NES.png"
+  },
+  {
+    "title": "Mario Bros",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Console/Mario Bros NES.jpg"
+  },
+  {
+    "title": "Mega Man",
+    "platform": "Console",
+    "year": 1987,
+    "colors": ["#06B6D4", "#1F2937"],
+    "cover": "covers/Console/MegaMan NES.jpg"
+  },
+  {
+    "title": "Mickey's Safari in Letterland",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#EC4899", "#FBBF24"],
+    "cover": "covers/Console/Mickey's_Safari_in_Letterland_NES.jpg"
+  },
+  {
+    "title": "Mickey Mouse Capade",
+    "platform": "Console",
+    "year": 1988,
+    "colors": ["#EC4899", "#FBBF24"],
+    "cover": "covers/Console/MickeyMousecapadeNES.jpg"
+  },
+  {
+    "title": "Mighty Bomb Jack",
+    "platform": "Console",
+    "year": 1987,
+    "colors": ["#FBBF24", "#1F2937"],
+    "cover": "covers/Console/MightyBombJackNES.jpg"
+  },
+  {
+    "title": "Monster in my Pocket",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#7C3AED", "#FCD34D"],
+    "cover": "covers/Console/Monster_in_my_Pocket(NES).PNG"
+  },
+  {
+    "title": "Ninja Gaiden II",
+    "platform": "Console",
+    "year": 1990,
+    "colors": ["#000000", "#DC2626"],
+    "cover": "covers/Console/Ninja_Gaiden_II Nes.jpg"
+  },
+  {
+    "title": "Pac-Man",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#FBBF24", "#1F2937"],
+    "cover": "covers/Console/PACMAN NES.png"
+  },
+  {
+    "title": "Popeye",
+    "platform": "Console",
+    "year": 1983,
+    "colors": ["#8B6F47", "#DC2626"],
+    "cover": "covers/Console/Popeye_NES.png"
+  },
+  {
+    "title": "Road Fighter",
+    "platform": "Console",
+    "year": 1984,
+    "colors": ["#DC2626", "#1E3A8A"],
+    "cover": "covers/Console/RoadFighterNES.jpg"
+  },
+  {
+    "title": "Robocop 3",
+    "platform": "Console",
+    "year": 1993,
+    "colors": ["#1E40AF", "#FBBF24"],
+    "cover": "covers/Console/RoboCop 3 NES.jpg"
+  },
+  {
+    "title": "Robocop 2",
+    "platform": "Console",
+    "year": 1991,
+    "colors": ["#1E40AF", "#FBBF24"],
+    "cover": "covers/Console/RoboCop_2_NES.jpg"
+  },
+  {
+    "title": "Robocop",
+    "platform": "Console",
+    "year": 1989,
+    "colors": ["#1E40AF", "#FBBF24"],
+    "cover": "covers/Console/RoboCop_NES.jpg"
+  },
+  {
+    "title": "Shatterhand",
+    "platform": "Console",
+    "year": 1991,
+    "colors": ["#DC2626", "#1F2937"],
+    "cover": "covers/Console/ShatterhandNES.jpg"
+  },
+  {
+    "title": "Soccer",
+    "platform": "Console",
+    "year": 1985,
+    "colors": ["#10B981", "#FFFFFF"],
+    "cover": "covers/Console/SoccerNES.jpg"
+  },
+  {
+    "title": "Spiderman Return of the Sinister Six",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#EF4444", "#1F2937"],
+    "cover": "covers/Console/Spiderman Return of the Sinister Six NES.jpg"
+  },
+  {
+    "title": "Street Fighter II",
+    "platform": "Console",
+    "year": 1991,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Console/StreetFighter II NES.jpg"
+  },
+  {
+    "title": "Super Contra",
+    "platform": "Console",
+    "year": 1990,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Console/Super_contra NES.jpg"
+  },
+  {
+    "title": "Super Mario Bros",
+    "platform": "Console",
+    "year": 1985,
+    "colors": ["#EF4444", "#FBBF24"],
+    "cover": "covers/Console/Super_Mario_BrosNES.png"
+  },
+  {
+    "title": "Tag Team Wrestling",
+    "platform": "Console",
+    "year": 1987,
+    "colors": ["#DC2626", "#1E3A8A"],
+    "cover": "covers/Console/TagTeam Wrestling NES.jpg"
+  },
+  {
+    "title": "Tiny Toon Adventures",
+    "platform": "Console",
+    "year": 1990,
+    "colors": ["#06B6D4", "#EC4899"],
+    "cover": "covers/Console/Tiny_Toon_Adventures_NES.jpg"
+  },
+  {
+    "title": "TMNT Tournament Fighters",
+    "platform": "Console",
+    "year": 1993,
+    "colors": ["#10B981", "#DC2626"],
+    "cover": "covers/Console/TMNT Tournament Fighters.jpg"
+  },
+  {
+    "title": "Track and Field 2",
+    "platform": "Console",
+    "year": 1992,
+    "colors": ["#06B6D4", "#FBBF24"],
+    "cover": "covers/Console/Track_and_Field_2 NES.jpg"
+  },
+  {
+    "title": "Yie Ar Kung Fu",
+    "platform": "Console",
+    "year": 1985,
+    "colors": ["#1E40AF", "#FCD34D"],
+    "cover": "covers/Console/Yie Ar Kung Fu NES.jpg"
+  }
+]

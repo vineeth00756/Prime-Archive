@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: prime-archive
+    runtime: python
+    runtimeVersion: "3.11"
+    buildCommand: echo "No build required"
+    startCommand: python server.py
+    envVars:
+      - key: PORT
+        value: 8080

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME ARCHIVE // Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/data.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/sounds.js" defer></script>
+  <script src="../js/router.js" defer></script>
+</head>
+<body data-base="..">
+  <div class="scan-sweep"></div>
+
+  <header class="hud">
+    <a class="hud-logo" href="index.html"><span class="dot"></span> PRIME&nbsp;ARCHIVE</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="stats.html">Stats</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="editor.html">Editor</a>
+    </nav>
+    <div class="hud-stats">
+      <span>PLAYED <b id="hud-total">0</b></span>
+      <span>COVERS <b id="hud-covers">0</b></span>
+      <span>SYSTEMS <b id="hud-platforms">0</b></span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="blip">*</span> personal collection - childhood to now</div>
+          <h1>Vineeth's Archive</h1>
+          <p class="hero-sub">A portfolio for the Windows, Android, Emulator, and console games I have played. Every game gets a cover slot, whether finished, partial, or left midway, like a digital CD shelf built across the years.</p>
+          <div class="actions">
+            <a class="button primary" href="collection.html">Open Collection</a>
+            <a class="button" href="stats.html">View Stats</a>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><b>Covers loaded</b><span id="home-covers">0</span></div>
+            <div class="stat"><b>Systems</b><span id="home-platforms">0</span></div>
+            <div class="stat"><b>Newest release</b><span id="home-newest">0</span></div>
+            <div class="stat"><b>Rule</b><span>Windows, Android, Emulator, and Console</span></div>
+          </div>
+        </div>
+        <div class="hero-side">
+
+  <!-- PRIME ARCHIVE ROTATING SCANNER -->
+  <div class="archive-ring" aria-hidden="true">
+    <div class="archive-ring-core">
+      <span class="ring-line ring-line-1"></span>
+      <span class="ring-line ring-line-2"></span>
+      <span class="ring-line ring-line-3"></span>
+
+      <span class="ring-tick tick-1"></span>
+      <span class="ring-tick tick-2"></span>
+      <span class="ring-tick tick-3"></span>
+      <span class="ring-tick tick-4"></span>
+      <span class="ring-tick tick-5"></span>
+      <span class="ring-tick tick-6"></span>
+
+      <div class="ring-center">
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-side-panels">
+
+    <aside class="counter-panel profile-image" aria-label="Profile picture">
+      <img src="../covers/profile.png" alt="Profile picture">
+    </aside>
+
+    <aside class="counter-panel" aria-label="Played game count">
+      <div class="counter display" id="hero-counter" data-val="0">0</div>
+      <div class="counter-label">games played<br>all platforms tracked</div>
+    </aside>
+
+  </div>
+
+</div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="blip">*</span> recent shelf scan</div>
+          <h2>Featured Covers</h2>
+          <p class="lead">A quick look at the cover-backed archive entries. Add or update images in the `covers` folder and the shelf will use them as game boxes.</p>
+        </div>
+        <a class="button" href="collection.html">Browse All</a>
+      </div>
+      <div class="grid" id="featured-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>played since childhood - Windows, Android, Emulator, and Console</span>
+    <span id="foot-count">0 games played</span>
+  </footer>
+</body>
+</html>

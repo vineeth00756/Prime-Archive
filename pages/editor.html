@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME ARCHIVE // Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/data.js" defer></script>
+  <script src="../js/shared.js" defer></script>
+  <script src="../js/sounds.js" defer></script>
+  <script src="../js/router.js" defer></script>
+</head>
+<body data-base="..">
+  <div class="scan-sweep"></div>
+
+  <header class="hud">
+    <a class="hud-logo" href="index.html"><span class="dot"></span> PRIME&nbsp;ARCHIVE</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="stats.html">Stats</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="active" href="editor.html">Editor</a>
+    </nav>
+    <div class="hud-stats">
+      <span>PLAYED <b id="hud-total">0</b></span>
+      <span>COVERS <b id="hud-covers">0</b></span>
+      <span>SYSTEMS <b id="hud-platforms">0</b></span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="blip">*</span> secured access</div>
+          <h2>Data Editor</h2>
+          <p class="lead">Unlock the editor to add, edit, delete, import, or export game entries. Changes are stored in this browser and reflected across the collection and stats pages.</p>
+        </div>
+      </div>
+
+      <div class="info-card" id="editor-lock">
+        <div class="field">
+          <label for="editor-password">Password</label>
+          <input id="editor-password" type="password" autocomplete="current-password" placeholder="enter editor password">
+        </div>
+        <div class="editor-tools">
+          <button class="button primary" id="unlock-editor" type="button">Unlock Editor</button>
+        </div>
+        <div class="message" data-editor-message></div>
+      </div>
+
+      <div id="editor-panel" style="display:none;">
+        <div class="editor-shell">
+          <form class="info-card editor-form" id="game-form">
+            <b id="form-mode">Add Game</b>
+            <div class="field">
+              <label for="game-title">Title</label>
+              <input id="game-title" type="text" autocomplete="off" required>
+            </div>
+            <div class="field">
+              <label for="game-platform">Platform</label>
+              <select id="game-platform" required>
+                <option value="" selected disabled hidden>Select platform</option>
+                <option value="Windows">Windows</option>
+                <option value="Android">Android</option>
+                <option value="Emulator">Emulator</option>
+                <option value="Console">Console</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="game-year">Release Year</label>
+              <input id="game-year" type="number" min="1970" max="2100">
+            </div>
+            <div class="field">
+              <label for="game-cover">Cover Path</label>
+              <input id="game-cover" type="text" autocomplete="off" placeholder="covers/game-name.jpg">
+            </div>
+            <div class="field">
+              <label for="game-color-one">Primary Color</label>
+              <input id="game-color-one" type="color" value="#5fc7ff">
+            </div>
+            <div class="field">
+              <label for="game-color-two">Secondary Color</label>
+              <input id="game-color-two" type="color" value="#101922">
+            </div>
+            <div class="editor-tools">
+              <button class="button primary" type="submit">Save Game</button>
+              <button class="button" id="clear-form" type="button">Clear</button>
+            </div>
+          </form>
+
+          <section class="info-card">
+            <b>Archive Entries: <span id="editor-count">0</span></b>
+            <div class="editor-tools">
+              <button class="button" id="export-data" type="button">Export JSON</button>
+              <label class="button" for="import-data">Import JSON</label>
+              <input id="import-data" type="file" accept="application/json" style="display:none">
+              <button class="button" id="reset-data" type="button">Reset Defaults</button>
+              <button class="button" id="bulk-delete" type="button">Delete Games</button>
+              <button class="button" id="logout-editor" type="button">Logout</button>
+            </div>
+            <div class="message" data-editor-message></div>
+            <div id="editor-list"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>played since childhood - Windows, Android, Emulator, and Console</span>
+    <span id="foot-count">0 games played</span>
+  </footer>
+</body>
+</html>
